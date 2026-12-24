@@ -48,4 +48,5 @@ The device can be programmed using [`main.cpp`](main.cpp).
 
 ### Found a bug?
 
-If you find a bug, contact me at [yohananashaat@gmail.com](mailto:yohananashaat@gmail.com).
+If you find a bug, contact me at [yohananashaat@gmail.com](mailto:yohananashaat@gmail.com) or 
+Check out [my portfolio](https://uu-portfolio.vercel.app) for more details.
